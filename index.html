@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERROR | Raslen, Freelance Web Developer</title>
+    <meta name="description" content="Freelance web developer building fast, responsive websites and web apps for small businesses and startups. Based in Tunisia, working remotely.">
+    <meta name="theme-color" content="#0c0a0a">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("js")</script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#top" class="brand" aria-label="ERROR, back to top">
+                <img src="logo-mark.png" alt="" class="brand-mark" width="40" height="40">
+                <span class="brand-name">Error</span>
+            </a>
+            <nav class="header-nav" aria-label="Main">
+                <a href="#work" class="nav-item">Work</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#process" class="nav-item">Process</a>
+                <a href="#contact" class="nav-item nav-cta">Hire me</a>
+            </nav>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="fullscreenMenu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile menu -->
+    <div class="fullscreen-menu" id="fullscreenMenu" aria-hidden="true">
+        <nav class="menu-content" aria-label="Mobile">
+            <a href="#work" class="menu-link">Work</a>
+            <a href="#services" class="menu-link">Services</a>
+            <a href="#about" class="menu-link">About</a>
+            <a href="#process" class="menu-link">Process</a>
+            <a href="#contact" class="menu-link">Hire me</a>
+        </nav>
+    </div>
+
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <p class="hero-label rise" style="--d:0.1s">Freelance web developer</p>
+                    <h1 class="hero-title rise" style="--d:0.2s">Websites that work on every screen</h1>
+                    <p class="hero-lead rise" style="--d:0.35s">
+                        I'm Raslen. I design and build business sites, landing pages and interactive web apps,
+                        and you talk directly to the person writing the code.
+                    </p>
+                    <div class="hero-actions rise" style="--d:0.5s">
+                        <a href="#contact" class="btn btn-primary">Start a project</a>
+                        <a href="#work" class="btn btn-ghost">See my work</a>
+                    </div>
+                </div>
+
+                <div class="hero-emblem" aria-hidden="false">
+                    <img src="logo-mark.png" alt="ERROR emblem: a crowned letter R wrapped in thorns" width="528" height="528">
+                </div>
+            </div>
+
+            <div class="wrap">
+                <dl class="hero-meta rise" style="--d:0.7s">
+                    <div class="meta-item">
+                        <dt>Based in</dt>
+                        <dd>Tunisia, working remotely</dd>
+                    </div>
+                    <div class="meta-item">
+                        <dt>Status</dt>
+                        <dd class="available"><span class="dot" aria-hidden="true"></span>Open to new projects</dd>
+                    </div>
+                    <div class="meta-item">
+                        <dt>Reply time</dt>
+                        <dd>Within 24 hours</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Work -->
+        <section id="work" class="section section-surface">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <h2 class="section-title">Selected work</h2>
+                    <p class="section-intro">Software I built from the ground up, from the operating system to the language and the tools around it.</p>
+                </header>
+
+                <div class="projects">
+                    <article class="project reveal">
+                        <div class="project-visual">
+                            <span class="project-initial" aria-hidden="true">N</span>
+                            <img src="assets/OS.png" alt="Screenshot of NebulaOS" loading="lazy" onerror="this.remove()">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-name">NebulaOS</h3>
+                            <p class="project-desc">An operating system built from scratch by a single developer, written in C and assembly for 32-bit x86. It is nearly complete, with a few features still in progress.</p>
+                            <ul class="tags">
+                                <li>C</li>
+                                <li>Assembly</li>
+                                <li>x86</li>
+                                <li>Kernel</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="project-cta">Ask for a demo</a>
+                    </article>
+
+                    <article class="project reveal">
+                        <div class="project-visual">
+                            <span class="project-initial" aria-hidden="true">L</span>
+                            <img src="assets/Lang.png" alt="Screenshot of the Arabic programming language" loading="lazy" onerror="this.remove()">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-name">Arabic programming language</h3>
+                            <p class="project-desc">A programming language with Arabic syntax, available as a Java application and as a complete website. An English-keyword version is written in C++.</p>
+                            <ul class="tags">
+                                <li>Java</li>
+                                <li>C++</li>
+                                <li>Web</li>
+                                <li>Compiler</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="project-cta">Ask for a demo</a>
+                    </article>
+
+                    <article class="project reveal">
+                        <div class="project-visual">
+                            <span class="project-initial" aria-hidden="true">I</span>
+                            <img src="assets/IDE.png" alt="Screenshot of the custom IDE" loading="lazy" onerror="this.remove()">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-name">IDE for a custom language</h3>
+                            <p class="project-desc">A dedicated development environment for the language, with extra features beyond a standard code editor.</p>
+                            <ul class="tags">
+                                <li>IDE</li>
+                                <li>Desktop app</li>
+                                <li>Developer tools</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="project-cta">Ask for a demo</a>
+                    </article>
+                </div>
+
+                <div class="more-work reveal">
+                    <h3>Live web projects</h3>
+                    <ul>
+                        <li><a href="https://raslen069-byte.github.io/website/" target="_blank" rel="noopener">AETHER, culinary platform<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                        <li><a href="https://raslen069-byte.github.io/bleutooth/" target="_blank" rel="noopener">Bluetooth web interface<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                        <li><a href="https://raslen069-byte.github.io/Portfolio/" target="_blank" rel="noopener">Earlier portfolio<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <h2 class="section-title">What I can build for you</h2>
+                    <p class="section-intro">From a single landing page to a custom interactive tool.</p>
+                </header>
+
+                <div class="services">
+                    <article class="service reveal">
+                        <h3 class="service-title">Websites and landing pages</h3>
+                        <p class="service-desc">Clean, responsive sites for businesses, products and personal brands, built with HTML, CSS and JavaScript.</p>
+                        <ul class="service-list">
+                            <li>Responsive on phone, tablet and desktop</li>
+                            <li>Fast loading</li>
+                            <li>Contact forms</li>
+                            <li>Hosting setup</li>
+                        </ul>
+                    </article>
+
+                    <article class="service reveal">
+                        <h3 class="service-title">Interactive web apps</h3>
+                        <p class="service-desc">Tools and dashboards that run in the browser, from calculators to real-time interfaces.</p>
+                        <ul class="service-list">
+                            <li>Dynamic interfaces</li>
+                            <li>Canvas graphics</li>
+                            <li>Animation and effects</li>
+                            <li>Node.js back ends</li>
+                        </ul>
+                    </article>
+
+                    <article class="service reveal">
+                        <h3 class="service-title">APIs and device integration</h3>
+                        <p class="service-desc">Connecting your site to other services and to hardware through modern browser APIs.</p>
+                        <ul class="service-list">
+                            <li>Web Bluetooth</li>
+                            <li>REST APIs</li>
+                            <li>Live data</li>
+                            <li>Python scripts and automation</li>
+                        </ul>
+                    </article>
+
+                    <article class="service reveal">
+                        <h3 class="service-title">UI design and redesign</h3>
+                        <p class="service-desc">Clear layouts, readable type and a consistent look, drafted in Figma before any code is written.</p>
+                        <ul class="service-list">
+                            <li>Layout and typography</li>
+                            <li>Colour palettes</li>
+                            <li>Prototypes</li>
+                            <li>Refreshing an existing site</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section section-surface">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <h2 class="section-title">About me</h2>
+                </header>
+
+                <div class="about">
+                    <div class="about-text reveal">
+                        <p class="lead">
+                            I'm a developer who cares about sites that are clean, quick and easy to use.
+                        </p>
+                        <p>
+                            I have two years of hands-on experience. Besides websites, I have built an operating system,
+                            a programming language and its IDE from scratch, so I am comfortable with hard problems.
+                        </p>
+                        <p>
+                            I write code that is simple to maintain, explain my decisions in plain language and
+                            keep you updated while the work is in progress.
+                        </p>
+                    </div>
+
+                    <dl class="facts reveal">
+                        <div class="fact"><dt>Projects completed</dt><dd data-count="5">5+</dd></div>
+                        <div class="fact"><dt>Years of experience</dt><dd data-count="2">2+</dd></div>
+                        <div class="fact"><dt>Reply time</dt><dd data-count="24" data-suffix="h">24h</dd></div>
+                    </dl>
+                </div>
+
+                <div class="skills">
+                    <div class="skills-col reveal">
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>HTML5 and CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Node.js and Python</li>
+                            <li>C, C++ and Java</li>
+                        </ul>
+                    </div>
+                    <div class="skills-col reveal">
+                        <h3>Web platform</h3>
+                        <ul>
+                            <li>Responsive design</li>
+                            <li>Canvas API</li>
+                            <li>Web Bluetooth API</li>
+                            <li>REST APIs</li>
+                        </ul>
+                    </div>
+                    <div class="skills-col reveal">
+                        <h3>Tools</h3>
+                        <ul>
+                            <li>Git and GitHub</li>
+                            <li>Figma</li>
+                            <li>VS Code and Chrome DevTools</li>
+                            <li>Vercel and Netlify</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section id="process" class="section">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <h2 class="section-title">How we work together</h2>
+                    <p class="section-intro">Four steps, with you in the loop the whole time.</p>
+                </header>
+
+                <ol class="steps">
+                    <li class="step reveal">
+                        <span class="step-num" aria-hidden="true">1</span>
+                        <h3>Brief and quote</h3>
+                        <p>You describe the goal, the audience and the deadline. I reply with questions, a clear scope and a price.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-num" aria-hidden="true">2</span>
+                        <h3>Design preview</h3>
+                        <p>You see the layout and style before development starts, so changes are cheap.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-num" aria-hidden="true">3</span>
+                        <h3>Build and review</h3>
+                        <p>I build the site and share a working version early. You give feedback and I refine.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-num" aria-hidden="true">4</span>
+                        <h3>Launch and support</h3>
+                        <p>I put it online, check it on real devices and stay available for fixes after delivery.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section section-surface">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <h2 class="section-title">Start a project</h2>
+                </header>
+
+                <div class="contact">
+                    <div class="contact-info reveal">
+                        <p class="contact-text">
+                            Tell me what you need. I'll reply within 24 hours with questions and a quote.
+                        </p>
+                        <ul class="contact-list">
+                            <li>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:raslen069@gmail.com" class="contact-link">raslen069@gmail.com</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/raslen069-byte" target="_blank" rel="noopener" class="contact-link">github.com/raslen069-byte</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">Location</span>
+                                <span>Manouba, Tunisia (remote)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <form class="contact-form reveal" id="contactForm" novalidate data-endpoint="https://formsubmit.co/ajax/raslen069@gmail.com" data-email="raslen069@gmail.com">
+                        <div class="field">
+                            <label for="name">Your name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Your email</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="message">What do you need built?</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <button type="submit" class="btn btn-primary">Send message</button>
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <a href="#top" class="brand" aria-label="ERROR, back to top">
+                <img src="logo-mark.png" alt="" class="brand-mark" width="40" height="40">
+                <span class="brand-name">Error</span>
+            </a>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="#work">Work</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#process">Process</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="copyright">&copy; <span id="year">2026</span> Raslen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
