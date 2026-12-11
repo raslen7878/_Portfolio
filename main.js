@@ -206,11 +206,12 @@
                     });
                     const result = await res.json().catch(() => ({}));
                     if (!res.ok || result.success === 'false' || result.success === false) {
-                        throw new Error('Send failed');
+                        throw new Error(result.message || `Send failed (HTTP ${res.status})`);
                     }
                     form.reset();
                     setStatus('Message sent. I will reply within 24 hours.', 'success');
                 } catch (err) {
+                    console.error('Contact form:', err.message || err);
                     // Fall back to the visitor's email app so the message is never lost
                     setStatus(`Could not send it from here, opening your email app instead. You can also write to ${form.dataset.email}.`, 'error');
                     openMailApp();
